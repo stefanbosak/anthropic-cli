@@ -17,9 +17,9 @@
 <!-- VERSION_INFO_START -->
 | Component | Version |
 |-----------|---------|
-| **Anthropic CLI** | [`2.17.0`](https://github.com/anthropics/anthropic-cli/releases/tag/v2.17.0) |
+| **Anthropic CLI** | [`2.19.0`](https://github.com/anthropics/anthropic-cli/releases/tag/v2.19.0) |
 
-> 🔄 Last updated: 2026-12-07T21:21:39Z · [Build #52](https://github.com/stefanbosak/anthropic-cli/actions/runs/47921508230)
+> 🔄 Last updated: 2026-12-10T19:24:14Z · [Build #54](https://github.com/stefanbosak/anthropic-cli/actions/runs/48627106841)
 <!-- VERSION_INFO_END -->
 
 ---
