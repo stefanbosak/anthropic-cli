@@ -41,6 +41,7 @@ RUN apt-get update \
     iputils-ping \
     jq \
     kmod \
+    less \
     lsof \
     openssh-client \
     pandoc \
@@ -55,7 +56,9 @@ RUN apt-get update \
     whois \
   && apt-get clean \
   && apt-get autoremove -y \
-  && rm -rf /var/lib/apt/lists/*
+  && rm -rf /var/lib/apt/lists/* \
+  && update-alternatives --set pager /usr/bin/less \
+  && sed -i 's/ID=.*/ID=debian/' /etc/os-release
 
 RUN if getent group "${CONTAINER_GROUP_ID}" > /dev/null; then \
       _existing_group="$(getent group "${CONTAINER_GROUP_ID}" | cut -d: -f1)"; \
